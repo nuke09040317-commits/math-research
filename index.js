@@ -41,7 +41,8 @@ export function apply(ctx) {
     ctx.skills.register({
       name: 'math-research',
       description,
-      content: body,
+      content: body.replace(/^\n+/, ''),
+      source: 'runtime',
       path: join(packageDir, 'SKILL.md'),
       resourceBase: { kind: 'directory', path: packageDir },
     }),

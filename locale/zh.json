@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "数学研究",
+    "description": "随插件提供 math-research 技能：面向个人低算力、省 Token 的数学研究与 Math-to-Code 工程工作流，涵盖猜想分级、反例搜索、8–16 GB Windows 上的 Lean 4 / Mathlib 形式化、精确 Oracle 对拍与 Lean 文件反作弊审计。启用后直接让 agent 调用 math-research 技能即可，不新增工具、不后台运行。随包 Python 脚本仅在本机运行，需 Python 3.10+、无第三方依赖、不联网。Lean 检查需本机 Lean 4 工具链；没有工具链时只能用静态审计。"
+  }
+}

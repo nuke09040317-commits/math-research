@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Math research",
+    "description": "Ships the math-research skill, a low-compute workflow for solo math research and math-to-code engineering: conjecture triage, counterexample search, Lean 4 / Mathlib formalization on 8-16 GB Windows, exact-oracle cross-checks, and anti-cheat audits of Lean files. Enable the bundle and ask the agent for the math-research skill; no extra tool appears and nothing runs in the background. The bundled Python scripts run locally, need Python 3.10+ and no third-party packages, and never send data over the network. Lean checks require a local Lean 4 toolchain; without one, only the static audits are available."
+  }
+}

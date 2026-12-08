@@ -1,6 +1,6 @@
 # math-research
 
-面向**个人研究者、低配主机与有限 Token 预算**的 AI 辅助数学研究与 **Math-to-Code（数学驱动工程开发）** Agent Skill。
+面向**个人研究者、8–16 GB Windows 低配主机与有限 Token 预算**的 AI 辅助数学研究与 **Math-to-Code（数学驱动工程开发）** Agent Skill。低内存、省 Token、**零第三方依赖**（纯 Python 3.10+ 标准库）。
 
 > **核心定位**：不靠纯 Token 暴力搜索硬拼；把 LLM 当作“代码生成器 + 文献/思路翻译层”，把计算、证伪、对拍与内核校验外包给确定性程序。
 

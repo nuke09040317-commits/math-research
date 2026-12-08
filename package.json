@@ -1,7 +1,7 @@
 {
   "name": "dsh-math-research",
   "version": "1.0.0",
-  "description": "DeepSeek Harness bundle that ships the math-research skill: low-compute Lean 4 formalization, math-to-code oracles, and anti-cheat auditing.",
+  "description": "Low-RAM, token-frugal DSH plugin and portable skill for AI math research and Math-to-Code on 8-16 GB Windows. Zero third-party dependencies (Python stdlib only): memory-capped Lean 4 runner, log summarizer, axiom/anti-cheat auditor, 28-item pitfalls guide, exact-vs-float oracle tests.",
   "type": "module",
   "exports": {
     ".": "./index.js",
